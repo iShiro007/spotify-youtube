@@ -724,6 +724,9 @@ display: none;
       // windows the centre column collapses and the library overflows it. Keep the
       // original three-panel proportions at any width below 1280px.
       '@media (max-width:1280px){div.PbMBx95owTmQYYdfnp3j{grid-template-columns:clamp(220px,28vw,300px) minmax(0,1fr) clamp(250px,29vw,300px) !important;}#Desktop_LeftSidebar_Id.nWqHVdNL4CdxyvxYNFI8{width:100% !important;min-width:0;}}',
+      // The saved snapshot also froze the wide-library header: icon-only Create button,
+      // three filter chips and the overflow chevron, exactly like Spotify at this width.
+      '@media (max-width:1280px){#Desktop_LeftSidebar_Id button[aria-label="Create"] span{display:none !important;}#Desktop_LeftSidebar_Id button[aria-label="Create"]{width:32px;min-width:32px;padding:0;justify-content:center;}#Desktop_LeftSidebar_Id [aria-label="Podcasts"]{display:none !important;}#Desktop_LeftSidebar_Id .ziR6VlU1xb5TpEc1Qnul{position:relative;}#Desktop_LeftSidebar_Id .ziR6VlU1xb5TpEc1Qnul::after{content:"›";position:absolute;right:0;top:50%;transform:translateY(-50%);width:24px;text-align:center;font:400 22px/1 Arial,sans-serif;color:#b3b3b3;pointer-events:none;}}',
       // YouTube paints its own title / channel / share button / logo inside a
       // cross-origin iframe, which cannot be restyled from the parent page. Render the
       // iframe at four times the slot size, clip away YouTube's fixed-size top title
