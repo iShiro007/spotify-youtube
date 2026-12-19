@@ -720,6 +720,10 @@ display: none;
     if (document.getElementById('yt-spotify-style')) return;
     var css = [
       '#yt-spotify-embed{position:absolute;inset:0;background:#000;overflow:hidden;}',
+      // The saved snapshot froze Spotify's grid at 420px auto columns, so on smaller
+      // windows the centre column collapses and the library overflows it. Keep the
+      // original three-panel proportions at any width below 1280px.
+      '@media (max-width:1280px){div.PbMBx95owTmQYYdfnp3j{grid-template-columns:clamp(220px,28vw,300px) minmax(0,1fr) clamp(250px,29vw,300px) !important;}#Desktop_LeftSidebar_Id.nWqHVdNL4CdxyvxYNFI8{width:100% !important;min-width:0;}}',
       // YouTube paints its own title / channel / share button / logo inside a
       // cross-origin iframe, which cannot be restyled from the parent page. Render the
       // iframe at four times the slot size, clip away YouTube's fixed-size top title
